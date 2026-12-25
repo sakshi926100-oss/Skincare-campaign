@@ -250,3 +250,5 @@ of launching many products at once, the brand will test two everyday
 essentials, listen to customers and improve based on real feedback. The
 long-term goal is to earn customer trust through consistent quality,
 honest communication and responsible growth.
+## Live Campaign Links
+- **Instagram:** https://www.instagram.com/sakora_4562?avpt=ZHU3cG10Y3BzemI1
